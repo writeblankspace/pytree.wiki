@@ -2,5 +2,4 @@ Chill, chat, and grow a tree!
 
 `Made with 🤍 by Gabrielle`
 
-https://pytree.tumblr.com/<br>
-https://github.com/writeblankspace/pytree/
+[Website](https://pytree.tumblr.com/) | [GitHub](https://github.com/writeblankspace/pytree/) | [Wikis](https://github.com/writeblankspace/pytree/wiki)
