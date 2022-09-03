@@ -2,7 +2,7 @@ To start using commands with the bot, type a `/` in the chat.
 
 ![image](https://user-images.githubusercontent.com/75297066/180638846-5f56f84c-fd82-49c9-81c4-3d6cd900a002.png)
 
-# Interface
+## Interface
 
 Slash commands are easier to use and are more self-explanatory than text commands.
 
@@ -12,7 +12,7 @@ On the right of the commands panel is a list of the selected applications' comma
 
 You can also keep typing to search for a command.
 
-# Using a command
+## Using a command
 
 For this example, we will be using one of Discord's built-in commands: `/ban`
 
@@ -34,7 +34,7 @@ Otherwise, you can continue with the optional parameters. The `reason` parameter
 
 ![image](https://user-images.githubusercontent.com/75297066/180639499-fb62ef1d-cbe5-4c44-9d1d-ae6572db0102.png)
 
-# Modals
+## Modals
 
 Discord also has its own forms. You can select it as a normal command.
 
