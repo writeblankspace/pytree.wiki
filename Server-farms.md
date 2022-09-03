@@ -20,9 +20,11 @@ There is a 1 in `{blight_chance}` chance that the Blight will occur for every me
 
 Farmers can take care of their farm with these actions. They could alter the variables in the farm.
 
-**Watering:** multiplies the `{bloom_chance}` by 0.95. This means that the Bloom will occur more often.
-**Strengthening:** adds 1% to the `{strengthened_crops}` percentage. This means that there will be more crops that are safe from the Blight.
-**Weeding:** multiplies the `{blight_strength}` by 1.10. This means that the Blight has a higher chance of occurring, but also means that the plants will grow more during a Bloom.
+**Watering:** changes your action to watering (see formulae below). This means that the Bloom will occur more often.
+**Strengthening:** changes your action to strengthening (see formulae below). This means that there will be more crops that are safe from the Blight.
+**Weeding:** changes your action to weeding (see formulae below). This means that the Blight has a higher chance of occurring, but also means that the plants will grow more during a Bloom.
+
+Every Blight and bot restart, your actions are reset.
 
 ## Farm variables
 
@@ -31,7 +33,29 @@ Here are the variables used in the farm. Note that these aren't the exact variab
 ```py
 # watering_farmers, strengthening_farmers, and weeding_farmers are the farmers that are doing those actions
 # x ** y is the same as x ^ y (to the power of)
-bloom_chance = 1300 * (0.95 ** watering_farmers)
-strengthened_crops = strengthening_farmers
-blight_strength = blight_strength * (1.10 ** weeding_farmers) # blight strength increments regularly
-blight_chance = 50000 - blight_strength
+
+def find_bloom():
+    bloom_chance = 1300 * (0.95 ** watering_farmers)
+
+def find_strengthened():
+    strengthened_crops = strengthening_farmers
+
+# the blight is a bit more complicated.
+
+def init_blight():
+    blight_strength = 1
+
+def find_blight():
+    blight_strength = blight_strength * (1.10 ** weeding_farmers)
+    blight_chance = 50000 - blight_strength
+
+def blight_loop():
+    """ this loops regularly """
+    if random.randint(1, blight_chance) == 1:
+        # the blight happens
+        blight_strength = 0
+        # and other stuff happens too but this is essentially what happens
+    else:
+        # the blight is nearrinnggg
+        blight_strength += 1   
+```
