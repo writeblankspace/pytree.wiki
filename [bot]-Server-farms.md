@@ -28,7 +28,7 @@ Every Blight and bot restart, your actions are reset.
 
 ## Farm variables
 
-Here are the variables used in the farm. Note that these aren't the exact variable names!
+Here are the variables used in the farm. This isn't the exact code, but it will give you a good idea of how the farm works.
 
 ```py
 # watering_farmers, strengthening_farmers, and weeding_farmers are the farmers that are doing those actions
