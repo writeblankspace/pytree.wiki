@@ -21,7 +21,9 @@ There is a 1 in `{blight_chance}` chance that the Blight will occur for every me
 Farmers can take care of their farm with these actions. They could alter the variables in the farm.
 
 **Watering:** changes your action to watering (see formulae below). This means that the Bloom will occur more often.
+
 **Strengthening:** changes your action to strengthening (see formulae below). This means that there will be more crops that are safe from the Blight.
+
 **Weeding:** changes your action to weeding (see formulae below). This means that the Blight has a higher chance of occurring, but also means that the plants will grow more during a Bloom.
 
 Every Blight and bot restart, your actions are reset.
@@ -33,6 +35,12 @@ Here are the variables used in the farm. This isn't the exact code, but it will 
 ```py
 # watering_farmers, strengthening_farmers, and weeding_farmers are the farmers that are doing those actions
 # x ** y is the same as x ^ y (to the power of)
+
+# variable list:
+# - bloom chance
+# - strengthened_crops
+# - blight_strength
+# - blight_chance
 
 def find_bloom():
     bloom_chance = 1300 * (0.95 ** watering_farmers)
