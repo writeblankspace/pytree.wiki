@@ -21,3 +21,5 @@ Discord now supports [slash commands and interactions](https://discord.com/blog/
     The bot is usually offline when I’m not on the computer. This is because the bot is hosted there (24/7 hosting is quite expensive. Free choices are unreliable). Occasionally, the bot will go offline while I’m fixing some code in it.
     
 - **How did you make the bot?**
+
+    The bot is coded using discord.py, a Python library for making Discord bots. 
