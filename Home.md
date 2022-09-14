@@ -2,8 +2,6 @@ Chill, chat, and grow a tree!
 
 This bot is a general multi-purpose bot for our private server of friends. You can chat to level up, and grow a tree every month. You can also earn coins and catch the bugs around your tree, and rank up in the leaderboards.
 
-**Please visit https://writebots.notaku.site for the full wiki**
-
 ## Slash commands
 
 Discord now supports [slash commands and interactions](https://discord.com/blog/welcome-to-the-new-era-of-discord-apps). This means that most commands are self-documenting and will not be fully covered in the documentation.
